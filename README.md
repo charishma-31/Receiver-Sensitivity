@@ -31,6 +31,9 @@ Receiver specifications:
 
 Using the formulas above, calculate the receiver sensitivity.
 
+<img width="1111" height="1415" alt="image" src="https://github.com/user-attachments/assets/de541cba-f9a7-429a-9c5b-776744a7f032" />
+
+
 ---
 
 ## Layout
@@ -58,6 +61,10 @@ Steps:
 2. Set attenuator to **20 dB**.  
 3. Run the simulation.  
 4. Adjust attenuator until **Q factor = 6.00 ± 0.05**.  
+
+<img width="1600" height="785" alt="image" src="https://github.com/user-attachments/assets/59570a5c-928c-49f5-ab71-674ee384962c" />
+
+<img width="1600" height="780" alt="image" src="https://github.com/user-attachments/assets/9f8b485b-33a6-42b5-82f7-835246d8d893" />
 
 ---
 
