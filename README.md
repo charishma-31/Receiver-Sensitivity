@@ -31,7 +31,7 @@ Receiver specifications:
 
 Using the formulas above, calculate the receiver sensitivity.
 
-<img width="1111" height="1415" alt="image" src="https://github.com/user-attachments/assets/de541cba-f9a7-429a-9c5b-776744a7f032" />
+<img width="1280" height="919" alt="WhatsApp Image 2026-12-12 at 7 16 03 PM" src="https://github.com/user-attachments/assets/9392bc4f-d506-4fe7-b8dd-84727c89ebba" />
 
 
 ---
